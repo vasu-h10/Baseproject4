@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Z-Index Masterclass</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <h2>TechVerse</h2>
+
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Services</a>
+            <a href="#">About</a>
+        </div>
+
+        <!-- NOTIFICATION -->
+        <div class="notification">
+            <span>🔔</span>
+            <span class="badge">5</span>
+        </div>
+
+        <!-- DROPDOWN -->
+        <div class="dropdown">
+            <button class="profile-button">Profile ▼</button>
+
+            <div class="dropdown-menu">
+                <a href="#">My Account</a>
+                <a href="#">Settings</a>
+                <a href="#">Logout</a>
+            </div>
+        </div>
+
+    </nav>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="container">
+
+        <h1>Understanding CSS Z-Index</h1>
+
+        <p>
+            Change the z-index values in CSS
+            and observe which element appears in front.
+        </p>
+
+
+        <!-- OVERLAPPING CARDS -->
+        <section class="section">
+
+            <h2>1. Overlapping Cards</h2>
+
+            <div class="stack-area">
+
+                <div class="card card-one">
+                    <h3>Card A</h3>
+                    <p>z-index: 1</p>
+                </div>
+
+                <div class="card card-two">
+                    <h3>Card B</h3>
+                    <p>z-index: 2</p>
+                </div>
+
+                <div class="card card-three">
+                    <h3>Card C</h3>
+                    <p>z-index: 3</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- DROPDOWN DEMO -->
+        <section class="section">
+
+            <h2>2. Dropdown Menu</h2>
+
+            <p>
+                Hover over the profile button
+                to display the dropdown menu.
+            </p>
+
+            <div class="dropdown-demo">
+
+                <button class="dropdown-trigger">
+                    Open Menu ▼
+                </button>
+
+                <div class="dropdown-content">
+                    <a href="#">Dashboard</a>
+                    <a href="#">My Profile</a>
+                    <a href="#">Settings</a>
+                    <a href="#">Logout</a>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MODAL DEMO -->
+        <section class="section">
+
+            <h2>3. Modal Overlay</h2>
+
+            <p>
+                A modal appears above the website content.
+            </p>
+
+            <button id="openModal" class="primary-button">
+                Open Modal
+            </button>
+
+        </section>
+
+
+        <!-- MODAL -->
+        <div class="modal-overlay" id="modal">
+
+            <div class="modal-box">
+
+                <button id="closeModal" class="close-button">
+                    ×
+                </button>
+
+                <h2>Welcome!</h2>
+
+                <p>
+                    This popup is displayed above
+                    the background content.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- FLOATING BUTTON -->
+        <button class="chat-button">
+            💬 Chat Support
+        </button>
+
+
+        <!-- EXTRA CONTENT FOR SCROLLING -->
+        <section class="section extra-content">
+
+            <h2>4. Scrolling Content</h2>
+
+            <p>
+                Scroll down to observe the sticky navbar
+                and fixed chat button.
+            </p>
+
+            <p>Content section 1</p>
+            <p>Content section 2</p>
+            <p>Content section 3</p>
+            <p>Content section 4</p>
+
+        </section>
+
+    </main>
+
+
+    <script>
+
+        const openModal =
+            document.getElementById("openModal");
+
+        const closeModal =
+            document.getElementById("closeModal");
+
+        const modal =
+            document.getElementById("modal");
+
+        openModal.addEventListener("click", () => {
+            modal.classList.add("active");
+        });
+
+        closeModal.addEventListener("click", () => {
+            modal.classList.remove("active");
+        });
+
+        modal.addEventListener("click", (event) => {
+            if (event.target === modal) {
+                modal.classList.remove("active");
+            }
+        });
+
+    </script>
+
+</body>
+</html>
