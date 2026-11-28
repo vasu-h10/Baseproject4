@@ -1,0 +1,369 @@
+
+/* =========================
+   1. GLOBAL STYLES
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+
+/* =========================
+   2. NAVBAR
+========================= */
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: #1e293b;
+    color: white;
+
+    padding: 20px;
+
+    position: sticky;
+    top: 0;
+
+    z-index: 100;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+
+/* =========================
+   3. NOTIFICATION BADGE
+========================= */
+
+.notification {
+    position: relative;
+    font-size: 25px;
+}
+
+.badge {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+
+    width: 22px;
+    height: 22px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: red;
+    color: white;
+
+    font-size: 12px;
+    border-radius: 50%;
+
+    z-index: 2;
+}
+
+
+/* =========================
+   4. DROPDOWN MENU
+========================= */
+
+.dropdown {
+    position: relative;
+}
+
+.profile-button {
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+.dropdown-menu {
+    display: none;
+
+    position: absolute;
+    top: 100%;
+    right: 0;
+
+    width: 150px;
+    background: white;
+
+    box-shadow: 0 5px 15px #0003;
+
+    z-index: 200;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 12px;
+    color: #1e293b;
+    text-decoration: none;
+}
+
+.dropdown-menu a:hover {
+    background: #e2e8f0;
+}
+
+
+/* =========================
+   5. MAIN CONTENT
+========================= */
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+.container h1 {
+    margin-bottom: 10px;
+}
+
+.section {
+    background: white;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 12px;
+}
+
+.section h2 {
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   6. OVERLAPPING CARDS
+========================= */
+
+.stack-area {
+    position: relative;
+    height: 230px;
+}
+
+.card {
+    position: absolute;
+
+    width: 200px;
+    height: 130px;
+
+    padding: 20px;
+    border-radius: 12px;
+
+    color: white;
+}
+
+.card-one {
+    top: 10px;
+    left: 10px;
+
+    background: #2563eb;
+
+    z-index: 1;
+}
+
+.card-two {
+    top: 45px;
+    left: 90px;
+
+    background: #dc2626;
+
+    z-index: 2;
+}
+
+.card-three {
+    top: 80px;
+    left: 170px;
+
+    background: #16a34a;
+
+    z-index: 3;
+}
+
+
+/* =========================
+   7. DROPDOWN DEMO
+========================= */
+
+.dropdown-demo {
+    position: relative;
+    display: inline-block;
+    margin-top: 15px;
+}
+
+.dropdown-trigger {
+    background: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+.dropdown-content {
+    display: none;
+
+    position: absolute;
+    top: 100%;
+    left: 0;
+
+    width: 180px;
+    background: white;
+
+    box-shadow: 0 5px 15px #0003;
+
+    z-index: 10;
+}
+
+.dropdown-demo:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 12px;
+    text-decoration: none;
+    color: #1e293b;
+}
+
+
+/* =========================
+   8. MODAL OVERLAY
+========================= */
+
+.modal-overlay {
+    display: none;
+
+    position: fixed;
+    inset: 0;
+
+    background: #0009;
+
+    justify-content: center;
+    align-items: center;
+
+    z-index: 1000;
+}
+
+.modal-overlay.active {
+    display: flex;
+}
+
+.modal-box {
+    position: relative;
+
+    width: 90%;
+    max-width: 350px;
+
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+
+    z-index: 1001;
+}
+
+.close-button {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+
+    border: none;
+    background: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+
+/* =========================
+   9. BUTTONS
+========================= */
+
+.primary-button {
+    background: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+
+/* =========================
+   10. FIXED CHAT BUTTON
+========================= */
+
+.chat-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+
+    background: #16a34a;
+    color: white;
+
+    padding: 15px 20px;
+    border: none;
+    border-radius: 30px;
+
+    cursor: pointer;
+
+    z-index: 500;
+}
+
+
+/* =========================
+   11. EXTRA CONTENT
+========================= */
+
+.extra-content {
+    min-height: 500px;
+}
+
+.extra-content p {
+    margin: 35px 0;
+}
+
+
+/* =========================
+   12. MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: space-around;
+    }
+
+    .card {
+        width: 150px;
+    }
+
+    .card-two {
+        left: 65px;
+    }
+
+    .card-three {
+        left: 120px;
+    }
+}
